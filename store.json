@@ -1,52 +1,52 @@
 [
  {
-  "tag_name": "tv-v1.2.6",
-  "name": "TV 1.2.6",
+  "tag_name": "tv-v1.2.7",
+  "name": "TV 1.2.7",
   "draft": false,
   "prerelease": false,
-  "published_at": "2026-11-29T03:28:09Z",
+  "published_at": "2026-12-30T02:32:02Z",
   "assets": [
    {
     "name": "fele-living.apk",
-    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.6/fele-living.apk",
-    "size": 24675465,
-    "digest": "sha256:02ae2a77e33ab18191e074ff9b79d44749ed7b8bfcc94c4f935b3a49dfad5c6e"
+    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.7/fele-living.apk",
+    "size": 24685069,
+    "digest": "sha256:517485509cbda8e3b040e58a907d5fcf972fb7e21dff29e3ffdbfb83cb7d7932"
    },
    {
     "name": "fele-tv.apk",
-    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.6/fele-tv.apk",
-    "size": 24675469,
-    "digest": "sha256:25ec9fecb428ad97a835a19ba42cad293243ed3f62893786b5bdeddee65c295a"
+    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.7/fele-tv.apk",
+    "size": 24685065,
+    "digest": "sha256:595d8a1b29a3f68d3f1978a0bb358062dab92f5e780094bdaaca718c402a5159"
    },
    {
     "name": "fele.apk",
-    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.6/fele.apk",
-    "size": 24675469,
-    "digest": "sha256:b80d7038eafa3b152ab7cb532ce3f1b3be3d39dde58395ae2cca75693317b60c"
+    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.7/fele.apk",
+    "size": 24685053,
+    "digest": "sha256:06c98edc501e952e487809f0aa1b091890cdcac54109300182eb657f1f61e73e"
    },
    {
     "name": "oluwezee-bedroom.apk",
-    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.6/oluwezee-bedroom.apk",
-    "size": 24675585,
-    "digest": "sha256:a2a4e9e29009a0529c902fa986c060843d2d0f1cf47176c9dd0d6f5afb5a6782"
+    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.7/oluwezee-bedroom.apk",
+    "size": 24685197,
+    "digest": "sha256:87ca4b0a9edce298f044a9d2057a39682543bef63d65384b8418d968dc8adfc1"
    },
    {
     "name": "oluwezee-living-room.apk",
-    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.6/oluwezee-living-room.apk",
-    "size": 24675601,
-    "digest": "sha256:b99e14dbbbb24788ff36814364e8a874f0b2edd12dae3716fe6f5d88585be1e8"
+    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.7/oluwezee-living-room.apk",
+    "size": 24685177,
+    "digest": "sha256:5682a4c9792761627ad158931dae0736b3976a5118f6672e50bb4c7b12bf3624"
    },
    {
     "name": "oluwezee-parlour.apk",
-    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.6/oluwezee-parlour.apk",
-    "size": 24675549,
-    "digest": "sha256:a7332a92140bc3428aab0d32c6a06a4d8f50860f350d05bca37e7cd8ee19ff6a"
+    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.7/oluwezee-parlour.apk",
+    "size": 24685169,
+    "digest": "sha256:745c6bfe40974f51149dbf962ed24d6dc5ce12e753a41af2c853fad0f3f86105"
    },
    {
     "name": "oluwezee-tv.apk",
-    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.6/oluwezee-tv.apk",
-    "size": 24675569,
-    "digest": "sha256:bd690fff52c12f82268e2e917ce41dd405231d52fc6fc4642ca864f9ed6ee3c6"
+    "browser_download_url": "https://github.com/bakotesda-bot/oluwezee-updates/releases/download/tv-v1.2.7/oluwezee-tv.apk",
+    "size": 24685169,
+    "digest": "sha256:07f48b5577c61640edfe3421c9cc9248c1b8141916a2dea3634934df9d820ed1"
    }
   ]
  },
